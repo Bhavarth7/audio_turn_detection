@@ -1,0 +1,363 @@
+{
+  "artifact": "artifacts\\whisper_endpoint_head.pt",
+  "base_model": "openai/whisper-tiny",
+  "encoder_trainable": false,
+  "head_parameters": 150017,
+  "train_size": 480,
+  "validation_size": 120,
+  "seed": 42,
+  "epoch": 18,
+  "mean_train_loss": 0.49269275466601054,
+  "threshold_selection": {
+    "constraint": {
+      "max_false_completion_rate": 0.02
+    },
+    "selected": {
+      "threshold": 0.5,
+      "num_records": 120,
+      "confusion": {
+        "tp": 26,
+        "tn": 59,
+        "fp": 1,
+        "fn": 34
+      },
+      "false_completion_rate": 0.016666666666666666,
+      "false_completions_per_100_candidates": 1.6666666666666667,
+      "endpoint_recall": 0.43333333333333335,
+      "incomplete_recall": 0.9833333333333333,
+      "endpoint_precision": 0.9629629629629629,
+      "f1": 0.5977011494252873,
+      "balanced_accuracy": 0.7083333333333333,
+      "brier_score": 0.20792062749896095,
+      "log_loss": 0.6292564251560615,
+      "detection_delay_ms": {
+        "count": 0,
+        "median": null,
+        "p95": null
+      }
+    },
+    "num_thresholds_evaluated": 50,
+    "num_feasible": 50
+  },
+  "selected_threshold": 0.5,
+  "train_metrics": {
+    "threshold": 0.5,
+    "num_records": 480,
+    "confusion": {
+      "tp": 144,
+      "tn": 238,
+      "fp": 2,
+      "fn": 96
+    },
+    "false_completion_rate": 0.008333333333333333,
+    "false_completions_per_100_candidates": 0.8333333333333334,
+    "endpoint_recall": 0.6,
+    "incomplete_recall": 0.9916666666666667,
+    "endpoint_precision": 0.9863013698630136,
+    "f1": 0.7461139896373056,
+    "balanced_accuracy": 0.7958333333333334,
+    "brier_score": 0.14750381444896093,
+    "log_loss": 0.4521258611339866,
+    "detection_delay_ms": {
+      "count": 0,
+      "median": null,
+      "p95": null
+    }
+  },
+  "validation_metrics": {
+    "threshold": 0.5,
+    "num_records": 120,
+    "confusion": {
+      "tp": 26,
+      "tn": 59,
+      "fp": 1,
+      "fn": 34
+    },
+    "false_completion_rate": 0.016666666666666666,
+    "false_completions_per_100_candidates": 1.6666666666666667,
+    "endpoint_recall": 0.43333333333333335,
+    "incomplete_recall": 0.9833333333333333,
+    "endpoint_precision": 0.9629629629629629,
+    "f1": 0.5977011494252873,
+    "balanced_accuracy": 0.7083333333333333,
+    "brier_score": 0.20792062749896095,
+    "log_loss": 0.6292564251560615,
+    "detection_delay_ms": {
+      "count": 0,
+      "median": null,
+      "p95": null
+    }
+  },
+  "validation_slices": {
+    "language_mode": {
+      "en": {
+        "threshold": 0.5,
+        "num_records": 36,
+        "confusion": {
+          "tp": 8,
+          "tn": 18,
+          "fp": 0,
+          "fn": 10
+        },
+        "false_completion_rate": 0.0,
+        "false_completions_per_100_candidates": 0.0,
+        "endpoint_recall": 0.4444444444444444,
+        "incomplete_recall": 1.0,
+        "endpoint_precision": 1.0,
+        "f1": 0.6153846153846153,
+        "balanced_accuracy": 0.7222222222222222,
+        "brier_score": 0.19993639547941192,
+        "log_loss": 0.6148990159844768,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "hi": {
+        "threshold": 0.5,
+        "num_records": 36,
+        "confusion": {
+          "tp": 11,
+          "tn": 17,
+          "fp": 1,
+          "fn": 7
+        },
+        "false_completion_rate": 0.05555555555555555,
+        "false_completions_per_100_candidates": 5.555555555555555,
+        "endpoint_recall": 0.6111111111111112,
+        "incomplete_recall": 0.9444444444444444,
+        "endpoint_precision": 0.9166666666666666,
+        "f1": 0.7333333333333334,
+        "balanced_accuracy": 0.7777777777777778,
+        "brier_score": 0.18102404758596377,
+        "log_loss": 0.6037946712335613,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "mar": {
+        "threshold": 0.5,
+        "num_records": 24,
+        "confusion": {
+          "tp": 4,
+          "tn": 12,
+          "fp": 0,
+          "fn": 8
+        },
+        "false_completion_rate": 0.0,
+        "false_completions_per_100_candidates": 0.0,
+        "endpoint_recall": 0.3333333333333333,
+        "incomplete_recall": 1.0,
+        "endpoint_precision": 1.0,
+        "f1": 0.5,
+        "balanced_accuracy": 0.6666666666666666,
+        "brier_score": 0.24232863574246252,
+        "log_loss": 0.6898686421196948,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "other": {
+        "threshold": 0.5,
+        "num_records": 24,
+        "confusion": {
+          "tp": 3,
+          "tn": 12,
+          "fp": 0,
+          "fn": 9
+        },
+        "false_completion_rate": 0.0,
+        "false_completions_per_100_candidates": 0.0,
+        "endpoint_recall": 0.25,
+        "incomplete_recall": 1.0,
+        "endpoint_precision": 1.0,
+        "f1": 0.4,
+        "balanced_accuracy": 0.625,
+        "brier_score": 0.22583383715427893,
+        "log_loss": 0.6283729528335541,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    "synthetic": {
+      "False": {
+        "threshold": 0.5,
+        "num_records": 23,
+        "confusion": {
+          "tp": 6,
+          "tn": 14,
+          "fp": 0,
+          "fn": 3
+        },
+        "false_completion_rate": 0.0,
+        "false_completions_per_100_candidates": 0.0,
+        "endpoint_recall": 0.6666666666666666,
+        "incomplete_recall": 1.0,
+        "endpoint_precision": 1.0,
+        "f1": 0.8,
+        "balanced_accuracy": 0.8333333333333333,
+        "brier_score": 0.09536745169342763,
+        "log_loss": 0.30097293446402873,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "True": {
+        "threshold": 0.5,
+        "num_records": 97,
+        "confusion": {
+          "tp": 20,
+          "tn": 45,
+          "fp": 1,
+          "fn": 31
+        },
+        "false_completion_rate": 0.021739130434782608,
+        "false_completions_per_100_candidates": 2.1739130434782608,
+        "endpoint_recall": 0.39215686274509803,
+        "incomplete_recall": 0.9782608695652174,
+        "endpoint_precision": 0.9523809523809523,
+        "f1": 0.5555555555555556,
+        "balanced_accuracy": 0.6852088661551577,
+        "brier_score": 0.23460849392707717,
+        "log_loss": 0.707096840474791,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    "filler_type": {
+      "end": {
+        "threshold": 0.5,
+        "num_records": 17,
+        "confusion": {
+          "tp": 0,
+          "tn": 17,
+          "fp": 0,
+          "fn": 0
+        },
+        "false_completion_rate": 0.0,
+        "false_completions_per_100_candidates": 0.0,
+        "endpoint_recall": null,
+        "incomplete_recall": 1.0,
+        "endpoint_precision": null,
+        "f1": null,
+        "balanced_accuracy": null,
+        "brier_score": 0.013504070965674027,
+        "log_loss": 0.07686231253573123,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "mid": {
+        "threshold": 0.5,
+        "num_records": 43,
+        "confusion": {
+          "tp": 7,
+          "tn": 17,
+          "fp": 1,
+          "fn": 18
+        },
+        "false_completion_rate": 0.05555555555555555,
+        "false_completions_per_100_candidates": 5.555555555555555,
+        "endpoint_recall": 0.28,
+        "incomplete_recall": 0.9444444444444444,
+        "endpoint_precision": 0.875,
+        "f1": 0.42424242424242425,
+        "balanced_accuracy": 0.6122222222222222,
+        "brier_score": 0.3145738673354008,
+        "log_loss": 0.9663802087896876,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "mid+end": {
+        "threshold": 0.5,
+        "num_records": 8,
+        "confusion": {
+          "tp": 0,
+          "tn": 8,
+          "fp": 0,
+          "fn": 0
+        },
+        "false_completion_rate": 0.0,
+        "false_completions_per_100_candidates": 0.0,
+        "endpoint_recall": null,
+        "incomplete_recall": 1.0,
+        "endpoint_precision": null,
+        "f1": null,
+        "balanced_accuracy": null,
+        "brier_score": 0.021184920108081588,
+        "log_loss": 0.11214121914882363,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "none": {
+        "threshold": 0.5,
+        "num_records": 24,
+        "confusion": {
+          "tp": 12,
+          "tn": 2,
+          "fp": 0,
+          "fn": 10
+        },
+        "false_completion_rate": 0.0,
+        "false_completions_per_100_candidates": 0.0,
+        "endpoint_recall": 0.5454545454545454,
+        "incomplete_recall": 1.0,
+        "endpoint_precision": 1.0,
+        "f1": 0.7058823529411764,
+        "balanced_accuracy": 0.7727272727272727,
+        "brier_score": 0.2817663299544681,
+        "log_loss": 0.7912822576076732,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "unknown": {
+        "threshold": 0.5,
+        "num_records": 28,
+        "confusion": {
+          "tp": 7,
+          "tn": 15,
+          "fp": 0,
+          "fn": 6
+        },
+        "false_completion_rate": 0.0,
+        "false_completions_per_100_candidates": 0.0,
+        "endpoint_recall": 0.5384615384615384,
+        "incomplete_recall": 1.0,
+        "endpoint_precision": 1.0,
+        "f1": 0.7000000000000001,
+        "balanced_accuracy": 0.7692307692307692,
+        "brier_score": 0.15222708993802628,
+        "log_loss": 0.45578067113887893,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      }
+    }
+  }
+}

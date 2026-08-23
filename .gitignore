@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.model-cache/
+data/
+artifacts/*
+samples/heldout/
+*.onnx
+*.pt
+*.pth
+!artifacts/whisper_endpoint_head.pt
+!artifacts/whisper_endpoint_head.json

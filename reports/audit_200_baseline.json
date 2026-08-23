@@ -1,0 +1,519 @@
+{
+  "backend": "acoustic-heuristic-v0",
+  "fixed_threshold": 0.7,
+  "failures": [],
+  "overall": {
+    "threshold": 0.7,
+    "num_records": 200,
+    "confusion": {
+      "tp": 74,
+      "tn": 50,
+      "fp": 50,
+      "fn": 26
+    },
+    "false_completion_rate": 0.5,
+    "false_completions_per_100_candidates": 50.0,
+    "endpoint_recall": 0.74,
+    "incomplete_recall": 0.5,
+    "endpoint_precision": 0.5967741935483871,
+    "f1": 0.6607142857142857,
+    "balanced_accuracy": 0.62,
+    "brier_score": 0.2705151095,
+    "log_loss": 0.7445152047743135,
+    "detection_delay_ms": {
+      "count": 0,
+      "median": null,
+      "p95": null
+    }
+  },
+  "slices": {
+    "language_mode": {
+      "en": {
+        "threshold": 0.7,
+        "num_records": 60,
+        "confusion": {
+          "tp": 19,
+          "tn": 13,
+          "fp": 17,
+          "fn": 11
+        },
+        "false_completion_rate": 0.5666666666666667,
+        "false_completions_per_100_candidates": 56.666666666666664,
+        "endpoint_recall": 0.6333333333333333,
+        "incomplete_recall": 0.43333333333333335,
+        "endpoint_precision": 0.5277777777777778,
+        "f1": 0.5757575757575758,
+        "balanced_accuracy": 0.5333333333333333,
+        "brier_score": 0.2834825384999999,
+        "log_loss": 0.7790018616299963,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "hi": {
+        "threshold": 0.7,
+        "num_records": 60,
+        "confusion": {
+          "tp": 26,
+          "tn": 18,
+          "fp": 12,
+          "fn": 4
+        },
+        "false_completion_rate": 0.4,
+        "false_completions_per_100_candidates": 40.0,
+        "endpoint_recall": 0.8666666666666667,
+        "incomplete_recall": 0.6,
+        "endpoint_precision": 0.6842105263157895,
+        "f1": 0.7647058823529413,
+        "balanced_accuracy": 0.7333333333333334,
+        "brier_score": 0.260452729,
+        "log_loss": 0.7176185541868153,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "mar": {
+        "threshold": 0.7,
+        "num_records": 40,
+        "confusion": {
+          "tp": 17,
+          "tn": 7,
+          "fp": 13,
+          "fn": 3
+        },
+        "false_completion_rate": 0.65,
+        "false_completions_per_100_candidates": 65.0,
+        "endpoint_recall": 0.85,
+        "incomplete_recall": 0.35,
+        "endpoint_precision": 0.5666666666666667,
+        "f1": 0.68,
+        "balanced_accuracy": 0.6,
+        "brier_score": 0.28620675924999994,
+        "log_loss": 0.7812495921548187,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "other": {
+        "threshold": 0.7,
+        "num_records": 40,
+        "confusion": {
+          "tp": 12,
+          "tn": 12,
+          "fp": 8,
+          "fn": 8
+        },
+        "false_completion_rate": 0.4,
+        "false_completions_per_100_candidates": 40.0,
+        "endpoint_recall": 0.6,
+        "incomplete_recall": 0.6,
+        "endpoint_precision": 0.6,
+        "f1": 0.6,
+        "balanced_accuracy": 0.6,
+        "brier_score": 0.25046588699999994,
+        "log_loss": 0.6963958079915342,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    "synthetic": {
+      "False": {
+        "threshold": 0.7,
+        "num_records": 38,
+        "confusion": {
+          "tp": 12,
+          "tn": 6,
+          "fp": 13,
+          "fn": 7
+        },
+        "false_completion_rate": 0.6842105263157895,
+        "false_completions_per_100_candidates": 68.42105263157895,
+        "endpoint_recall": 0.631578947368421,
+        "incomplete_recall": 0.3157894736842105,
+        "endpoint_precision": 0.48,
+        "f1": 0.5454545454545454,
+        "balanced_accuracy": 0.47368421052631576,
+        "brier_score": 0.2937584363157894,
+        "log_loss": 0.8077120043738265,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "True": {
+        "threshold": 0.7,
+        "num_records": 162,
+        "confusion": {
+          "tp": 62,
+          "tn": 44,
+          "fp": 37,
+          "fn": 19
+        },
+        "false_completion_rate": 0.4567901234567901,
+        "false_completions_per_100_candidates": 45.67901234567901,
+        "endpoint_recall": 0.7654320987654321,
+        "incomplete_recall": 0.5432098765432098,
+        "endpoint_precision": 0.6262626262626263,
+        "f1": 0.688888888888889,
+        "balanced_accuracy": 0.654320987654321,
+        "brier_score": 0.265062971111111,
+        "log_loss": 0.7296912641275146,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    "filler_type": {
+      "end": {
+        "threshold": 0.7,
+        "num_records": 28,
+        "confusion": {
+          "tp": 0,
+          "tn": 22,
+          "fp": 6,
+          "fn": 0
+        },
+        "false_completion_rate": 0.21428571428571427,
+        "false_completions_per_100_candidates": 21.428571428571427,
+        "endpoint_recall": null,
+        "incomplete_recall": 0.7857142857142857,
+        "endpoint_precision": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": null,
+        "brier_score": 0.3911114803571429,
+        "log_loss": 0.9955687616618679,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "mid": {
+        "threshold": 0.7,
+        "num_records": 73,
+        "confusion": {
+          "tp": 36,
+          "tn": 7,
+          "fp": 18,
+          "fn": 12
+        },
+        "false_completion_rate": 0.72,
+        "false_completions_per_100_candidates": 72.0,
+        "endpoint_recall": 0.75,
+        "incomplete_recall": 0.28,
+        "endpoint_precision": 0.6666666666666666,
+        "f1": 0.7058823529411765,
+        "balanced_accuracy": 0.515,
+        "brier_score": 0.2309655832876712,
+        "log_loss": 0.6596122965347119,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "mid+end": {
+        "threshold": 0.7,
+        "num_records": 15,
+        "confusion": {
+          "tp": 0,
+          "tn": 8,
+          "fp": 7,
+          "fn": 0
+        },
+        "false_completion_rate": 0.4666666666666667,
+        "false_completions_per_100_candidates": 46.666666666666664,
+        "endpoint_recall": null,
+        "incomplete_recall": 0.5333333333333333,
+        "endpoint_precision": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": null,
+        "brier_score": 0.4276214286666667,
+        "log_loss": 1.0853525339238645,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "none": {
+        "threshold": 0.7,
+        "num_records": 35,
+        "confusion": {
+          "tp": 23,
+          "tn": 2,
+          "fp": 5,
+          "fn": 5
+        },
+        "false_completion_rate": 0.7142857142857143,
+        "false_completions_per_100_candidates": 71.42857142857143,
+        "endpoint_recall": 0.8214285714285714,
+        "incomplete_recall": 0.2857142857142857,
+        "endpoint_precision": 0.8214285714285714,
+        "f1": 0.8214285714285714,
+        "balanced_accuracy": 0.5535714285714286,
+        "brier_score": 0.16146976942857144,
+        "log_loss": 0.5043481796910324,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "unknown": {
+        "threshold": 0.7,
+        "num_records": 49,
+        "confusion": {
+          "tp": 15,
+          "tn": 11,
+          "fp": 14,
+          "fn": 9
+        },
+        "false_completion_rate": 0.56,
+        "false_completions_per_100_candidates": 56.00000000000001,
+        "endpoint_recall": 0.625,
+        "incomplete_recall": 0.44,
+        "endpoint_precision": 0.5172413793103449,
+        "f1": 0.5660377358490567,
+        "balanced_accuracy": 0.5325,
+        "brier_score": 0.29031937775510197,
+        "log_loss": 0.7947539527194378,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    "source": {
+      "chirp3_1": {
+        "threshold": 0.7,
+        "num_records": 97,
+        "confusion": {
+          "tp": 38,
+          "tn": 26,
+          "fp": 21,
+          "fn": 12
+        },
+        "false_completion_rate": 0.44680851063829785,
+        "false_completions_per_100_candidates": 44.680851063829785,
+        "endpoint_recall": 0.76,
+        "incomplete_recall": 0.5531914893617021,
+        "endpoint_precision": 0.6440677966101694,
+        "f1": 0.6972477064220184,
+        "balanced_accuracy": 0.656595744680851,
+        "brier_score": 0.25728201917525767,
+        "log_loss": 0.7118970271646143,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "chirp3_2": {
+        "threshold": 0.7,
+        "num_records": 54,
+        "confusion": {
+          "tp": 21,
+          "tn": 13,
+          "fp": 15,
+          "fn": 5
+        },
+        "false_completion_rate": 0.5357142857142857,
+        "false_completions_per_100_candidates": 53.57142857142857,
+        "endpoint_recall": 0.8076923076923077,
+        "incomplete_recall": 0.4642857142857143,
+        "endpoint_precision": 0.5833333333333334,
+        "f1": 0.6774193548387097,
+        "balanced_accuracy": 0.635989010989011,
+        "brier_score": 0.27631512092592597,
+        "log_loss": 0.7575201043822737,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "human_5": {
+        "threshold": 0.7,
+        "num_records": 1,
+        "confusion": {
+          "tp": 0,
+          "tn": 0,
+          "fp": 1,
+          "fn": 0
+        },
+        "false_completion_rate": 1.0,
+        "false_completions_per_100_candidates": 100.0,
+        "endpoint_recall": null,
+        "incomplete_recall": 0.0,
+        "endpoint_precision": 0.0,
+        "f1": 0.0,
+        "balanced_accuracy": null,
+        "brier_score": 0.70492816,
+        "log_loss": 1.830084583549723,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "liva_1": {
+        "threshold": 0.7,
+        "num_records": 26,
+        "confusion": {
+          "tp": 10,
+          "tn": 1,
+          "fp": 12,
+          "fn": 3
+        },
+        "false_completion_rate": 0.9230769230769231,
+        "false_completions_per_100_candidates": 92.3076923076923,
+        "endpoint_recall": 0.7692307692307693,
+        "incomplete_recall": 0.07692307692307693,
+        "endpoint_precision": 0.45454545454545453,
+        "f1": 0.5714285714285714,
+        "balanced_accuracy": 0.42307692307692313,
+        "brier_score": 0.3237943176923077,
+        "log_loss": 0.8756618986549619,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "midcentury_1": {
+        "threshold": 0.7,
+        "num_records": 11,
+        "confusion": {
+          "tp": 2,
+          "tn": 5,
+          "fp": 0,
+          "fn": 4
+        },
+        "false_completion_rate": 0.0,
+        "false_completions_per_100_candidates": 0.0,
+        "endpoint_recall": 0.3333333333333333,
+        "incomplete_recall": 1.0,
+        "endpoint_precision": 1.0,
+        "f1": 0.5,
+        "balanced_accuracy": 0.6666666666666666,
+        "brier_score": 0.18538546909090908,
+        "log_loss": 0.5541602016024249,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "orpheus_endfiller_1": {
+        "threshold": 0.7,
+        "num_records": 1,
+        "confusion": {
+          "tp": 1,
+          "tn": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "false_completion_rate": null,
+        "false_completions_per_100_candidates": null,
+        "endpoint_recall": 1.0,
+        "incomplete_recall": null,
+        "endpoint_precision": 1.0,
+        "f1": 1.0,
+        "balanced_accuracy": null,
+        "brier_score": 0.035006410000000016,
+        "log_loss": 0.20714717822961048,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "orpheus_grammar_1": {
+        "threshold": 0.7,
+        "num_records": 3,
+        "confusion": {
+          "tp": 1,
+          "tn": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "false_completion_rate": 1.0,
+        "false_completions_per_100_candidates": 100.0,
+        "endpoint_recall": 0.5,
+        "incomplete_recall": 0.0,
+        "endpoint_precision": 0.5,
+        "f1": 0.5,
+        "balanced_accuracy": 0.25,
+        "brier_score": 0.2853106166666666,
+        "log_loss": 0.776028475314232,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "orpheus_midfiller_1": {
+        "threshold": 0.7,
+        "num_records": 2,
+        "confusion": {
+          "tp": 0,
+          "tn": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "false_completion_rate": 0.0,
+        "false_completions_per_100_candidates": 0.0,
+        "endpoint_recall": 0.0,
+        "incomplete_recall": 1.0,
+        "endpoint_precision": null,
+        "f1": 0.0,
+        "balanced_accuracy": 0.5,
+        "brier_score": 0.262895905,
+        "log_loss": 0.7192435035856798,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      },
+      "rime_2": {
+        "threshold": 0.7,
+        "num_records": 5,
+        "confusion": {
+          "tp": 1,
+          "tn": 4,
+          "fp": 0,
+          "fn": 0
+        },
+        "false_completion_rate": 0.0,
+        "false_completions_per_100_candidates": 0.0,
+        "endpoint_recall": 1.0,
+        "incomplete_recall": 1.0,
+        "endpoint_precision": 1.0,
+        "f1": 1.0,
+        "balanced_accuracy": 1.0,
+        "brier_score": 0.32921977199999997,
+        "log_loss": 0.8552335811406737,
+        "detection_delay_ms": {
+          "count": 0,
+          "median": null,
+          "p95": null
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "valid": true,
+  "num_records": 200,
+  "errors": [],
+  "warnings": [
+    "speaker_id missing for 200/200 records",
+    "200 records are clip-level and must not be treated as time-aligned frame supervision"
+  ],
+  "counts": {
+    "label": {
+      "0": 100,
+      "1": 100
+    },
+    "language_mode": {
+      "en": 60,
+      "hi": 60,
+      "mar": 40,
+      "other": 40
+    },
+    "split": {
+      "train": 200
+    },
+    "supervision_type": {
+      "clip_endpoint": 200
+    }
+  }
+}

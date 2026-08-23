@@ -1,0 +1,208 @@
+{
+  "test": {
+    "audio": {
+      "histogram": {
+        "bin_edges": [
+          0.24,
+          3.27379,
+          6.30759,
+          9.34138,
+          12.37518,
+          15.40897,
+          18.44276,
+          21.47656,
+          24.51035,
+          27.54415,
+          30.57794
+        ],
+        "hist": [
+          1935,
+          10647,
+          9784,
+          5766,
+          2795,
+          543,
+          33,
+          13,
+          4,
+          7
+        ]
+      },
+      "max": 30.57794,
+      "mean": 7.68379,
+      "median": 7.16,
+      "min": 0.24,
+      "nan_count": 0,
+      "nan_proportion": 0.0,
+      "std": 3.36705
+    },
+    "endfiller": {
+      "frequencies": {
+        "False": 16527,
+        "True": 8259
+      },
+      "nan_count": 6741,
+      "nan_proportion": 0.21382
+    },
+    "labels": {
+      "False": 15829,
+      "True": 15698
+    },
+    "languages": {
+      "ara": 947,
+      "ben": 1000,
+      "dan": 779,
+      "deu": 1322,
+      "eng": 7820,
+      "fin": 1010,
+      "fra": 1252,
+      "hin": 1284,
+      "ind": 971,
+      "ita": 782,
+      "jpn": 834,
+      "kor": 889,
+      "mar": 774,
+      "nld": 1398,
+      "nor": 1014,
+      "pol": 974,
+      "por": 1398,
+      "rus": 1468,
+      "spa": 1783,
+      "tur": 966,
+      "ukr": 929,
+      "vie": 1004,
+      "zho": 929
+    },
+    "midfiller": {
+      "frequencies": {
+        "False": 12112,
+        "True": 12674
+      },
+      "nan_count": 6741,
+      "nan_proportion": 0.21382
+    },
+    "num_examples_scanned": 31527,
+    "partial": false,
+    "sources": {
+      "chirp3_1": 16254,
+      "chirp3_2": 8428,
+      "chirp3_3_short": 104,
+      "human_5": 402,
+      "human_convcollector_1": 90,
+      "liva_1": 3831,
+      "midcentury_1": 1044,
+      "mundo_1": 496,
+      "orpheus_endfiller_1": 181,
+      "orpheus_grammar_1": 163,
+      "orpheus_midfiller_1": 140,
+      "rime_2": 394
+    },
+    "synthetic": {
+      "False": 5863,
+      "True": 25664
+    }
+  },
+  "train": {
+    "audio": {
+      "histogram": {
+        "bin_edges": [
+          0.36,
+          3.58364,
+          6.80728,
+          10.03091,
+          13.25455,
+          16.47819,
+          19.70183,
+          22.92547,
+          26.1491,
+          29.37274,
+          32.59638
+        ],
+        "hist": [
+          3068,
+          13710,
+          10842,
+          5841,
+          2364,
+          58,
+          18,
+          5,
+          6,
+          3
+        ]
+      },
+      "max": 32.59638,
+      "mean": 7.62159,
+      "median": 7.08,
+      "min": 0.36,
+      "nan_count": 0,
+      "nan_proportion": 0.0,
+      "std": 3.30692
+    },
+    "endfiller": {
+      "frequencies": {
+        "False": 19117,
+        "True": 9488
+      },
+      "nan_count": 7310,
+      "nan_proportion": 0.20354
+    },
+    "labels": {
+      "False": 18008,
+      "True": 17907
+    },
+    "languages": {
+      "ara": 947,
+      "ben": 1045,
+      "dan": 848,
+      "deu": 1575,
+      "eng": 8668,
+      "fin": 1055,
+      "fra": 1565,
+      "hin": 1633,
+      "ind": 1101,
+      "ita": 920,
+      "jpn": 939,
+      "kor": 1111,
+      "mar": 885,
+      "nld": 1650,
+      "nor": 1085,
+      "pol": 1131,
+      "por": 1665,
+      "rus": 1702,
+      "spa": 2223,
+      "tur": 1097,
+      "ukr": 939,
+      "vie": 1074,
+      "zho": 1057
+    },
+    "midfiller": {
+      "frequencies": {
+        "False": 13723,
+        "True": 14882
+      },
+      "nan_count": 7310,
+      "nan_proportion": 0.20354
+    },
+    "num_examples_scanned": 35915,
+    "partial": true,
+    "sources": {
+      "chirp3_1": 19535,
+      "chirp3_2": 8979,
+      "chirp3_3_short": 91,
+      "human_5": 469,
+      "human_convcollector_1": 96,
+      "liva_1": 4114,
+      "midcentury_1": 1085,
+      "mundo_1": 493,
+      "orpheus_endfiller_1": 214,
+      "orpheus_grammar_1": 192,
+      "orpheus_midfiller_1": 180,
+      "rime_2": 467
+    },
+    "synthetic": {
+      "False": 6257,
+      "True": 29658
+    }
+  }
+}
