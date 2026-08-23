@@ -8,9 +8,9 @@ from pathlib import Path
 
 import soundfile as sf
 
-from candidate_manifest import read_jsonl, write_jsonl
-from evaluate import endpoint_metrics, slice_metrics
-from turn_detector import predict_turn
+from turn_detection.baseline import predict_turn
+from turn_detection.manifest import read_jsonl, write_jsonl
+from turn_detection.metrics import endpoint_metrics, slice_metrics
 
 
 def main() -> None:
@@ -21,7 +21,7 @@ def main() -> None:
     parser.add_argument("--report", type=Path, default=Path("reports/audit_200_baseline.json"))
     args = parser.parse_args()
 
-    project_root = Path(__file__).resolve().parent
+    project_root = Path(__file__).resolve().parent.parent
     records = read_jsonl(args.manifest)
     predictions = []
     failures = []
@@ -59,4 +59,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

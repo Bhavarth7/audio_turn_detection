@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import gradio as gr
 
-from learned_detector import learned_model_available, learned_model_metadata, predict_learned_turn
-from turn_detector import predict_turn
+from turn_detection.baseline import predict_turn
+from turn_detection.learned import learned_model_available, learned_model_metadata, predict_learned_turn
 
 
 LEARNED_METADATA = learned_model_metadata()

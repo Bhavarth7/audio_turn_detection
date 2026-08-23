@@ -13,11 +13,12 @@ from urllib.request import urlopen
 
 import soundfile as sf
 
-from candidate_manifest import sha256_file, validate_records, write_jsonl
+from turn_detection.manifest import sha256_file, validate_records, write_jsonl
 
 
 DATASET = "pipecat-ai/smart-turn-data-v3.2-train"
-PAGE_CACHE = Path(__file__).resolve().parent / "data" / "metadata_pages"
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PAGE_CACHE = PROJECT_ROOT / "data" / "metadata_pages"
 BASE_QUOTAS = {
     ("hi", 0): 30,
     ("hi", 1): 30,
@@ -216,7 +217,7 @@ def main() -> None:
     parser.add_argument("--report", type=Path, default=Path("reports/audit_200_validation.json"))
     args = parser.parse_args()
 
-    project_root = Path(__file__).resolve().parent
+    project_root = PROJECT_ROOT
     manifest_path = (project_root / args.manifest).resolve()
     audio_dir = (project_root / args.audio_dir).resolve()
     report_path = (project_root / args.report).resolve()

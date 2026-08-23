@@ -40,57 +40,57 @@ python -m unittest discover -s tests -v
 Run the lightweight metadata audit without downloading audio:
 
 ```bash
-python dataset_audit.py
+python -m scripts.audit_dataset
 ```
 
-See [reports/DATASET_AUDIT.md](reports/DATASET_AUDIT.md) for conclusions and the data strategy.
-
-The reproducible five-clip Gradio smoke review is in [reports/FIVE_SAMPLE_REVIEW.md](reports/FIVE_SAMPLE_REVIEW.md). Run it while `app.py` is serving locally:
+Run the reproducible five-clip smoke review while `app.py` is serving locally:
 
 ```bash
-python evaluate_five_samples.py --backend "Learned Whisper" --threshold 0.50
+python -m scripts.evaluate_five_samples --backend "Learned Whisper" --threshold 0.50
 ```
 
-The revised learned-model and Hinglish data plan is in [HINGLISH_EOU_PLAN.md](HINGLISH_EOU_PLAN.md).
+The resulting metrics are stored as JSON under `reports/`. The complete reasoning and findings are summarized in [SUBMISSION_SUMMARY.md](SUBMISSION_SUMMARY.md).
 
 ## Development data gate
 
 Create and validate the balanced 600-clip development set:
 
 ```bash
-python prepare_candidates.py --scale 3 --selection scan --max-scan 12000 --manifest data/manifests/audit_600.jsonl --audio-dir data/audit_200 --report reports/audit_600_validation.json
-python candidate_manifest.py data/manifests/audit_600.jsonl --require-audio
+python -m scripts.prepare_candidates --scale 3 --selection scan --max-scan 12000 --manifest data/manifests/audit_600.jsonl --audio-dir data/audit_200 --report reports/audit_600_validation.json
+python -m turn_detection.manifest data/manifests/audit_600.jsonl --require-audio
 ```
 
 Train the frozen-encoder endpoint head (the first run downloads Whisper Tiny):
 
 ```bash
-python train.py --manifest data/manifests/audit_600.jsonl --embedding-cache artifacts/audit_600_whisper_embeddings.pt --output artifacts/whisper_endpoint_head.pt --report reports/whisper_teacher_600_training.json --batch-size 4 --epochs 250
+python -m scripts.train --manifest data/manifests/audit_600.jsonl --embedding-cache artifacts/audit_600_whisper_embeddings.pt --output artifacts/whisper_endpoint_head.pt --report reports/whisper_teacher_600_training.json --batch-size 4 --epochs 250
 ```
 
 The checked-in `.pt` file contains only the endpoint-head weights and configuration; the standard Whisper Tiny encoder is loaded from Hugging Face.
 
-## Simplified structure
+## Repository structure
 
 ```text
 .
-├── app.py                    # Gradio/Hugging Face Space entry point
-├── turn_detector.py          # preprocessing, features, prediction contract
-├── learned_detector.py       # learned-model inference wrapper
-├── model.py                  # frozen Whisper pooling + endpoint head
-├── train.py                  # deterministic training/calibration pipeline
-├── dataset_audit.py          # metadata-only HF audit
-├── candidate_manifest.py     # schema, integrity, leakage validation
-├── prepare_candidates.py     # balanced training-audit builder
-├── evaluate.py               # endpoint metrics and threshold search
-├── score_manifest.py         # run current backend over a manifest
-├── tests/
-├── reports/
-├── requirements.txt         # demo dependencies
-├── artifacts/               # deployable endpoint-head weights + metadata
-├── requirements-train.txt   # training dependencies
-├── PLAN.md
-└── README.md
+├── app.py                         # Gradio / Hugging Face Space entry point
+├── turn_detection/                # reusable library code
+│   ├── baseline.py                # audio preprocessing and heuristic baseline
+│   ├── learned.py                 # learned-model inference wrapper
+│   ├── model.py                   # frozen Whisper pooling and endpoint head
+│   ├── manifest.py                # data schema and integrity checks
+│   └── metrics.py                 # safety metrics and threshold selection
+├── scripts/                       # reproducible command-line workflows
+│   ├── audit_dataset.py
+│   ├── prepare_candidates.py
+│   ├── train.py
+│   ├── score_manifest.py
+│   └── evaluate_five_samples.py
+├── artifacts/                     # deployable endpoint-head weights + metadata
+├── reports/                       # machine-readable experiment evidence
+├── tests/                         # unit and contract tests
+├── requirements.txt
+├── README.md
+└── SUBMISSION_SUMMARY.md
 ```
 
 ## What remains before production

@@ -2,7 +2,7 @@ import unittest
 
 import numpy as np
 
-from turn_detector import preprocess_audio, predict_turn
+from turn_detection.baseline import preprocess_audio, predict_turn
 
 
 class TurnDetectorTests(unittest.TestCase):
@@ -36,4 +36,3 @@ class TurnDetectorTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-

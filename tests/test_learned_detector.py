@@ -1,6 +1,6 @@
 import unittest
 
-from learned_detector import learned_model_available, learned_model_metadata
+from turn_detection.learned import learned_model_available, learned_model_metadata
 
 
 class LearnedDetectorTests(unittest.TestCase):

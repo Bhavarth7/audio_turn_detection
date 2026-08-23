@@ -10,11 +10,11 @@ from time import perf_counter
 import numpy as np
 import torch
 
-from model import EndpointHead, WhisperEmbedder
-from turn_detector import TurnPrediction, extract_acoustic_features, preprocess_audio
+from turn_detection.baseline import TurnPrediction, extract_acoustic_features, preprocess_audio
+from turn_detection.model import EndpointHead, WhisperEmbedder
 
 
-PROJECT_ROOT = Path(__file__).resolve().parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_ARTIFACT = PROJECT_ROOT / "artifacts" / "whisper_endpoint_head.pt"
 DEFAULT_MODEL_CACHE = PROJECT_ROOT / ".model-cache"
 
@@ -88,4 +88,3 @@ def get_learned_detector() -> LearnedTurnDetector:
 
 def predict_learned_turn(audio: tuple[int, np.ndarray], threshold: float | None = None) -> TurnPrediction:
     return get_learned_detector().predict(audio, threshold)
-

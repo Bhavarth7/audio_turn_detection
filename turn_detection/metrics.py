@@ -10,7 +10,7 @@ from pathlib import Path
 from statistics import median
 from typing import Any, Iterable
 
-from candidate_manifest import read_jsonl
+from turn_detection.manifest import read_jsonl
 
 
 def _ratio(numerator: float, denominator: float) -> float | None:

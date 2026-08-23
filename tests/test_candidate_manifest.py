@@ -2,7 +2,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from candidate_manifest import sha256_file, validate_manifest, validate_records, write_jsonl
+from turn_detection.manifest import sha256_file, validate_manifest, validate_records, write_jsonl
 
 
 def valid_record(audio_path: Path, split: str = "train") -> dict:

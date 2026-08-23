@@ -16,10 +16,10 @@ import soundfile as sf
 import torch
 from torch import nn
 
-from candidate_manifest import read_jsonl
-from evaluate import endpoint_metrics, select_threshold, slice_metrics
-from model import BASE_MODEL, EndpointHead, WhisperEmbedder
-from turn_detector import preprocess_audio
+from turn_detection.baseline import preprocess_audio
+from turn_detection.manifest import read_jsonl
+from turn_detection.metrics import endpoint_metrics, select_threshold, slice_metrics
+from turn_detection.model import BASE_MODEL, EndpointHead, WhisperEmbedder
 
 
 def stratified_split(records: list[dict[str, Any]], validation_fraction: float, seed: int) -> tuple[list[int], list[int]]:
@@ -68,7 +68,7 @@ def load_or_create_embeddings(
 
     print(f"Loading frozen encoder: {BASE_MODEL}")
     embedder = WhisperEmbedder(cache_dir=model_cache, device="cpu")
-    project_root = Path(__file__).resolve().parent
+    project_root = Path(__file__).resolve().parent.parent
     batches = []
     for start in range(0, len(records), batch_size):
         batch_records = records[start : start + batch_size]
@@ -259,4 +259,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

@@ -2,8 +2,8 @@ import unittest
 
 import torch
 
-from model import EndpointHead, WHISPER_INPUT_SAMPLES, left_pad_waveform, pool_encoder_states
-from train import stratified_split
+from turn_detection.model import EndpointHead, WHISPER_INPUT_SAMPLES, left_pad_waveform, pool_encoder_states
+from scripts.train import stratified_split
 
 
 class ModelTests(unittest.TestCase):

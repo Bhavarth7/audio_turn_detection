@@ -1,6 +1,6 @@
 import unittest
 
-from evaluate import endpoint_metrics, select_threshold, slice_metrics
+from turn_detection.metrics import endpoint_metrics, select_threshold, slice_metrics
 
 
 class EvaluationTests(unittest.TestCase):
